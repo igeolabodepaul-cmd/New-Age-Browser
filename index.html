@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenSpace Browser Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>🌐 GREENSPACE PORTAL</h1>
+            <div id="clock">00:00:00 AM</div>
+        </header>
+
+        <section class="search-section">
+            <form id="searchForm" onsubmit="event.preventDefault();">
+                <input type="text" id="engineSearch" placeholder="Search available engines (e.g., Google, DuckDuckGo)..." onkeyup="filterEngines()">
+            </form>
+        </section>
+
+        <main class="engines-grid" id="enginesGrid">
+            <a href="https://www.google.com" target="_blank" class="engine-card" data-name="google">
+                <div class="icon">🔍</div>
+                <h2>Google</h2>
+            </a>
+            <a href="https://www.bing.com" target="_blank" class="engine-card" data-name="bing">
+                <div class="icon">🦋</div>
+                <h2>Bing</h2>
+            </a>
+            <a href="https://www.duckduckgo.com" target="_blank" class="engine-card" data-name="duckduckgo">
+                <div class="icon">🦆</div>
+                <h2>DuckDuckGo</h2>
+            </a>
+            <a href="https://www.ecosia.org" target="_blank" class="engine-card" data-name="ecosia">
+                <div class="icon">🌳</div>
+                <h2>Ecosia</h2>
+            </a>
+            <a href="https://search.yahoo.com" target="_blank" class="engine-card" data-name="yahoo">
+                <div class="icon">💜</div>
+                <h2>Yahoo</h2>
+            </a>
+            <a href="https://www.baidu.com" target="_blank" class="engine-card" data-name="baidu">
+                <div class="icon">🐾</div>
+                <h2>Baidu</h2>
+            </a>
+            <a href="https://yandex.com" target="_blank" class="engine-card" data-name="yandex">
+                <div class="icon">🔴</div>
+                <h2>Yandex</h2>
+            </a>
+            <a href="https://www.startpage.com" target="_blank" class="engine-card" data-name="startpage">
+                <div class="icon">🛡️</div>
+                <h2>Startpage</h2>
+            </a>
+            <a href="https://www.qwant.com" target="_blank" class="engine-card" data-name="qwant">
+                <div class="icon">🌈</div>
+                <h2>Qwant</h2>
+            </a>
+            <a href="https://archive.org" target="_blank" class="engine-card" data-name="internet archive">
+                <div class="icon">🏛️</div>
+                <h2>Archive</h2>
+            </a>
+        </main>
+
+        <footer>
+            <hr>
+            <h3>ABOUT GREENSPACE</h3>
+            <p>GreenSpace Portal is a lightweight, green-themed specialized browser directory. It bridges the gap between major global search indexes, offering users direct, secure tunnel routing to 10 distinct search frameworks from a single, unified grid layout. Use the interactive form above to filter through platforms instantly or track real-time system metrics with the active digital clock module.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

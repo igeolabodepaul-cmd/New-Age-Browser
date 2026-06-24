@@ -1,0 +1,126 @@
+/* style.css */
+* {
+    box-sizing: border-box;
+    font-weight: 800; /* Forces all elements to use heavy bold text */
+}
+
+body {
+    background-color: #0a1f10;
+    color: #4af626;
+    font-family: 'Arial Black', Impact, sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 900px;
+}
+
+/* Header & Clock Styling */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 4px solid #4af626;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 1.8rem;
+    text-shadow: 0 0 8px rgba(74, 246, 38, 0.6);
+}
+
+#clock {
+    font-size: 1.4rem;
+    background-color: #123a1a;
+    padding: 8px 15px;
+    border: 2px solid #4af626;
+    border-radius: 4px;
+    color: #4af626;
+    box-shadow: 0 0 10px rgba(74, 246, 38, 0.4);
+}
+
+/* Form Styling */
+.search-section {
+    margin-bottom: 30px;
+}
+
+#engineSearch {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.1rem;
+    background-color: #123a1a;
+    border: 3px solid #4af626;
+    color: #fff;
+    border-radius: 6px;
+    outline: none;
+}
+
+#engineSearch:focus {
+    box-shadow: 0 0 15px #4af626;
+}
+
+/* Engines Layout Grid */
+.engines-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 20px;
+    min-height: 250px;
+}
+
+.engine-card {
+    background-color: #123a1a;
+    border: 3px solid #4af626;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    text-decoration: none;
+    color: #4af626;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.engine-card:hover {
+    background-color: #4af626;
+    color: #0a1f10;
+    transform: scale(1.05);
+}
+
+.engine-card .icon {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.engine-card h2 {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+/* Description Footer Styling */
+footer {
+    margin-top: 50px;
+    padding-top: 20px;
+}
+
+footer hr {
+    border: 0;
+    height: 2px;
+    background: #4af626;
+    margin-bottom: 20px;
+}
+
+footer h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-family: 'Courier New', monospace; /* Monospace font looks great for app telemetry/details */
+    font-weight: bold;
+    line-height: 1.6;
+    color: #a3fba3;
+}
